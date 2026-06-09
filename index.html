@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Komic Studio Design System</title>
+  <meta name="description" content="Komic Studio Design System by Komal Jain — HCI 472 Phase 2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <div class="sidebar-overlay" id="sidebarOverlay" aria-hidden="true"></div>
+
+  <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main navigation">
+    <div class="sidebar-header">
+      <img src="assets/logo.png" alt="Komic Studio" class="sidebar-logo">
+      <div class="sidebar-brand">Komic Studio<span>Design System v1.0</span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-label">Overview</div>
+        <a href="index.html" class="nav-link active" aria-current="page"><span class="nav-icon">🏠</span>Home</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">Foundations</div>
+        <a href="foundation/color.html" class="nav-link"><span class="nav-icon">🎨</span>Colors</a>
+        <a href="foundation/typography.html" class="nav-link"><span class="nav-icon">✏️</span>Typography</a>
+        <a href="foundation/logo.html" class="nav-link"><span class="nav-icon">⭐</span>Logo</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">Components</div>
+        <a href="components/buttons.html" class="nav-link"><span class="nav-icon">🔘</span>Buttons</a>
+        <a href="components/cards.html" class="nav-link"><span class="nav-icon">🃏</span>Cards</a>
+        <a href="components/navigation.html" class="nav-link"><span class="nav-icon">🧭</span>Navigation</a>
+        <a href="components/forms.html" class="nav-link"><span class="nav-icon">📝</span>Forms</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-label">Patterns</div>
+        <a href="patterns/landing-page.html" class="nav-link"><span class="nav-icon">📄</span>Landing Page</a>
+        <a href="patterns/case-study.html" class="nav-link"><span class="nav-icon">📊</span>Case Study</a>
+      </div>
+    </nav>
+    <div class="sidebar-footer"><strong>Komal Jain</strong><br>HCI 472 · Phase 2</div>
+  </aside>
+
+  <header class="mobile-header" role="banner">
+    <div class="mobile-brand"><img src="assets/logo.png" alt="Komic Studio">Komic Studio</div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+  </header>
+
+  <div class="layout">
+    <main class="main-content" id="main">
+
+      <!-- ═══════════════════════════════════════════
+           HERO SECTION
+      ════════════════════════════════════════════ -->
+      <section class="hero" aria-label="Introduction">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="hero-pill">✦ Komic Studio Design System</div>
+          <h1 class="hero-title">Hi, I'm Komal Jain</h1>
+          <p class="hero-subtitle">Illustrator, Graphic Designer, and Website Designer</p>
+          <p class="hero-desc">I create thoughtful visual experiences that combine creativity, accessibility, and user-centered design.</p>
+          <div class="hero-btns">
+            <a href="foundation/color.html" class="btn-primary">Explore Design System</a>
+            <a href="#featured" class="btn-secondary">View Portfolio</a>
+          </div>
+          <div class="hero-tags" aria-label="Areas of expertise">
+            <span class="hero-tag">Creative</span>
+            <span class="hero-tag">Illustration</span>
+            <span class="hero-tag">Graphic Design</span>
+            <span class="hero-tag">Web Design</span>
+            <span class="hero-tag">Collaborative</span>
+            <span class="hero-tag">User-Centered</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           ABOUT SECTION
+      ════════════════════════════════════════════ -->
+      <section class="home-section" aria-labelledby="about-heading">
+        <div class="section-eyebrow">About Me</div>
+        <h2 class="section-h2" id="about-heading">Designing with Purpose</h2>
+        <div class="about-grid">
+          <div class="about-stats">
+            <div class="stat-card anim delay-1">
+              <div class="stat-num">50+</div>
+              <div class="stat-lbl">Projects</div>
+            </div>
+            <div class="stat-card anim delay-2">
+              <div class="stat-num">3+</div>
+              <div class="stat-lbl">Years</div>
+            </div>
+            <div class="stat-card anim delay-3">
+              <div class="stat-num">2</div>
+              <div class="stat-lbl">Degrees</div>
+            </div>
+            <div class="stat-card anim delay-4">
+              <div class="stat-num">100%</div>
+              <div class="stat-lbl">Passion</div>
+            </div>
+          </div>
+          <div class="about-bio anim delay-2">
+            <p>Komal Jain is an illustrator, graphic designer, and website designer passionate about creating visual experiences that are both beautiful and accessible. Her work spans from expressive character illustrations to polished brand identities and fully responsive web interfaces.</p>
+            <p>Studying Human-Computer Interaction has deepened her understanding of user-centered design principles — how people think, how they interact with systems, and how intentional design decisions can make those interactions more intuitive, inclusive, and meaningful.</p>
+            <p>She specializes in brand identity, digital illustration, and responsive web design, always approaching each project with a commitment to clarity, craft, and the people who will ultimately use what she creates.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           SKILLS SECTION
+      ════════════════════════════════════════════ -->
+      <section class="home-section" aria-labelledby="skills-heading">
+        <div class="section-eyebrow">Expertise</div>
+        <h2 class="section-h2" id="skills-heading">Skills &amp; Tools</h2>
+        <div class="skills-grid">
+          <div class="skill-card anim delay-1">
+            <div class="skill-icon" aria-hidden="true">🎨</div>
+            <div class="skill-name">Illustration</div>
+            <div class="skill-tools">Procreate, Adobe Illustrator, Fresco</div>
+          </div>
+          <div class="skill-card anim delay-2">
+            <div class="skill-icon" aria-hidden="true">🖌️</div>
+            <div class="skill-name">Graphic Design</div>
+            <div class="skill-tools">Figma, InDesign, Photoshop</div>
+          </div>
+          <div class="skill-card anim delay-3">
+            <div class="skill-icon" aria-hidden="true">💻</div>
+            <div class="skill-name">Web Design</div>
+            <div class="skill-tools">HTML, CSS, JavaScript, Bootstrap</div>
+          </div>
+          <div class="skill-card anim delay-4">
+            <div class="skill-icon" aria-hidden="true">🔬</div>
+            <div class="skill-name">UX Research</div>
+            <div class="skill-tools">User Interviews, Usability Testing, Surveys</div>
+          </div>
+          <div class="skill-card anim delay-1">
+            <div class="skill-icon" aria-hidden="true">🎯</div>
+            <div class="skill-name">Branding</div>
+            <div class="skill-tools">Logo Design, Style Guides, Typography</div>
+          </div>
+          <div class="skill-card anim delay-2">
+            <div class="skill-icon" aria-hidden="true">♿</div>
+            <div class="skill-name">Accessibility</div>
+            <div class="skill-tools">WCAG 2.1, ARIA, Screen Readers</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           FEATURED WORK SECTION
+      ════════════════════════════════════════════ -->
+      <section class="home-section" id="featured" aria-labelledby="work-heading">
+        <div class="section-eyebrow">Portfolio</div>
+        <h2 class="section-h2" id="work-heading">Featured Work</h2>
+        <div class="work-grid">
+          <article class="work-card anim delay-1">
+            <div class="work-thumb work-thumb--purple-indigo" aria-hidden="true">
+              <span>🎨</span>
+            </div>
+            <div class="work-info">
+              <div class="work-cat">Illustration</div>
+              <h3 class="work-title">Komic Characters</h3>
+              <p class="work-desc">A series of expressive character illustrations created for a children's book project.</p>
+            </div>
+          </article>
+          <article class="work-card anim delay-2">
+            <div class="work-thumb work-thumb--pink-purple" aria-hidden="true">
+              <span>🖌️</span>
+            </div>
+            <div class="work-info">
+              <div class="work-cat">Brand Identity</div>
+              <h3 class="work-title">Studio Rebrand</h3>
+              <p class="work-desc">Complete brand identity design including logo, color palette, and visual guidelines.</p>
+            </div>
+          </article>
+          <article class="work-card anim delay-3">
+            <div class="work-thumb work-thumb--indigo-blue" aria-hidden="true">
+              <span>💻</span>
+            </div>
+            <div class="work-info">
+              <div class="work-cat">Web Design</div>
+              <h3 class="work-title">Portfolio Site</h3>
+              <p class="work-desc">A responsive portfolio website designed and developed from scratch using HTML, CSS, and JavaScript.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           DESIGN TOKENS SECTION
+      ════════════════════════════════════════════ -->
+      <section class="home-section" aria-labelledby="tokens-heading">
+        <div class="section-eyebrow">Foundation</div>
+        <h2 class="section-h2" id="tokens-heading">Design Tokens</h2>
+        <p class="section-lead">Consistent variables that power the entire design system</p>
+        <div class="token-grid">
+          <div class="token-card anim delay-1">
+            <div class="token-cat">Colors</div>
+            <ul class="token-list" aria-label="Color tokens">
+              <li class="token-item">
+                <span class="token-swatch" style="background:#9333EA;" aria-hidden="true"></span>
+                <span class="token-name">--color-primary</span>
+                <span class="token-val">#9333EA</span>
+              </li>
+              <li class="token-item">
+                <span class="token-swatch" style="background:#F472B6;" aria-hidden="true"></span>
+                <span class="token-name">--color-secondary</span>
+                <span class="token-val">#F472B6</span>
+              </li>
+              <li class="token-item">
+                <span class="token-swatch" style="background:#7C3AED;" aria-hidden="true"></span>
+                <span class="token-name">--color-accent</span>
+                <span class="token-val">#7C3AED</span>
+              </li>
+              <li class="token-item">
+                <span class="token-swatch" style="background:#0F0F14;border:1px solid #333;" aria-hidden="true"></span>
+                <span class="token-name">--color-bg</span>
+                <span class="token-val">#0F0F14</span>
+              </li>
+            </ul>
+          </div>
+          <div class="token-card anim delay-2">
+            <div class="token-cat">Typography</div>
+            <ul class="token-list" aria-label="Typography tokens">
+              <li class="token-item">
+                <span class="token-icon" aria-hidden="true">Aa</span>
+                <span class="token-name">--font-heading</span>
+                <span class="token-val">Poppins</span>
+              </li>
+              <li class="token-item">
+                <span class="token-icon" aria-hidden="true">Aa</span>
+                <span class="token-name">--font-body</span>
+                <span class="token-val">Inter</span>
+              </li>
+              <li class="token-item">
+                <span class="token-icon" aria-hidden="true">Tx</span>
+                <span class="token-name">--text-xl</span>
+                <span class="token-val">1.25rem</span>
+              </li>
+              <li class="token-item">
+                <span class="token-icon" aria-hidden="true">B</span>
+                <span class="token-name">--weight-bold</span>
+                <span class="token-val">700</span>
+              </li>
+            </ul>
+          </div>
+          <div class="token-card anim delay-3">
+            <div class="token-cat">Spacing</div>
+            <ul class="token-list" aria-label="Spacing tokens">
+              <li class="token-item">
+                <span class="token-space-preview" style="width:16px;" aria-hidden="true"></span>
+                <span class="token-name">--space-4</span>
+                <span class="token-val">16px</span>
+              </li>
+              <li class="token-item">
+                <span class="token-space-preview" style="width:24px;" aria-hidden="true"></span>
+                <span class="token-name">--space-6</span>
+                <span class="token-val">24px</span>
+              </li>
+              <li class="token-item">
+                <span class="token-space-preview" style="width:32px;" aria-hidden="true"></span>
+                <span class="token-name">--space-8</span>
+                <span class="token-val">32px</span>
+              </li>
+              <li class="token-item">
+                <span class="token-space-preview" style="width:48px;" aria-hidden="true"></span>
+                <span class="token-name">--space-12</span>
+                <span class="token-val">48px</span>
+              </li>
+            </ul>
+          </div>
+          <div class="token-card anim delay-4">
+            <div class="token-cat">Radius</div>
+            <ul class="token-list" aria-label="Border radius tokens">
+              <li class="token-item">
+                <span class="token-radius-preview" style="border-radius:8px;" aria-hidden="true"></span>
+                <span class="token-name">--radius-sm</span>
+                <span class="token-val">8px</span>
+              </li>
+              <li class="token-item">
+                <span class="token-radius-preview" style="border-radius:16px;" aria-hidden="true"></span>
+                <span class="token-name">--radius-md</span>
+                <span class="token-val">16px</span>
+              </li>
+              <li class="token-item">
+                <span class="token-radius-preview" style="border-radius:24px;" aria-hidden="true"></span>
+                <span class="token-name">--radius-lg</span>
+                <span class="token-val">24px</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════════════════════════════════
+           PAGE FOOTER
+      ════════════════════════════════════════════ -->
+      <footer class="page-footer" role="contentinfo">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Komic Studio">
+          <span>Komic Studio Design System</span>
+        </div>
+        <div class="footer-txt">© 2026 Komal Jain · HCI 472 Phase 2</div>
+      </footer>
+
+    </main>
+  </div>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
